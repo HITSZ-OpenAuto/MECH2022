@@ -1,0 +1,47 @@
+{
+  ".github/workflows/trigger-workflow.yml": {
+    "size": 554,
+    "time": 1794022790,
+    "hash": "9f2143411eb3800520389d9c20c09c217929a7b7"
+  },
+  "LICENSE": {
+    "size": 20844,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  },
+  "README.md": {
+    "size": 3111,
+    "time": 1796568449,
+    "hash": "5b939c9aff3ab1ee09f61e78504ea9a39152ee97"
+  },
+  "assignments/.gitkeep": {
+    "size": 0,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  },
+  "exams/.gitkeep": {
+    "size": 0,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  },
+  "labs/.gitkeep": {
+    "size": 0,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  },
+  "notes/.gitkeep": {
+    "size": 0,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  },
+  "readme.toml": {
+    "size": 3076,
+    "time": 1796568439,
+    "hash": "38aa5db0b4deb9ed58b6a2036c5414b8380c9f99"
+  },
+  "slides/.gitkeep": {
+    "size": 0,
+    "time": 1752543454,
+    "hash": "f6b860f145ac8a5cc83b8b3f2ee41df1115eb015"
+  }
+}
